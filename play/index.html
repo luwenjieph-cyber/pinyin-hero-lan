@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拼音勇者 · Wenjie Arcade</title><meta name="description" content="一边练拼音，一边击退怪物。">
+<meta property="og:title" content="拼音勇者 · Wenjie Arcade"><meta property="og:description" content="一边练拼音，一边击退怪物。">
+<meta property="og:image" content="https://luwenjieph-cyber.github.io/pinyin-hero-lan/play/poster.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--accent:#87f1d0;background:#10141c;color:#f7f8fa;font:16px/1.5 Geist,system-ui,sans-serif}
+body{margin:auto;max-width:1200px;padding:24px 40px 48px}
+a{color:inherit;text-decoration:none}nav,.controls,.play,summary,footer{display:flex;align-items:center;gap:12px}
+nav,footer{justify-content:space-between}nav a,footer a{color:#c4ccd9;font-size:14px;font-weight:600}nav a:hover,footer a:hover{color:var(--accent)}
+select{font:inherit;font-size:16px;border:1px solid #4d5766;border-radius:8px;background:#191f2a;padding:8px 12px;min-height:44px;cursor:pointer;max-width:100%}
+a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:48px;align-items:center;margin:48px 0}
+small,figcaption,footer{font-size:14px;line-height:20px;color:#aebacc}
+small{color:var(--accent);font-weight:600;letter-spacing:.04em}
+h1,h2,p,figure,ol{margin:0}h1,h2{text-wrap:balance;overflow-wrap:anywhere}h1{font-size:60px;line-height:1.05;letter-spacing:-.04em;margin:12px 0 24px}
+.play{background:var(--accent);color:#10141c;border-radius:12px;padding:8px 12px;justify-content:center;font-weight:700;min-height:56px;font-size:20px;line-height:28px;transition:transform .2s ease,filter .2s ease}
+.play:hover{filter:brightness(1.08);transform:translateY(-2px)}.play:active{transform:scale(.98)}
+.controls{margin:12px 0 24px;justify-content:space-between;flex-wrap:wrap;color:#c2cbd7}
+p,li{font-size:18px;line-height:28px;text-wrap:pretty;color:#d2dae6}
+figure{min-width:0}img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #394352}figcaption{margin-top:8px}
+h2{font-size:24px;line-height:32px}ol{display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:32px;margin:16px 0 40px;list-style:none}li{display:flex;gap:12px;align-items:baseline}
+li:before{content:attr(data-n);color:var(--accent);font-weight:700;font-size:16px}
+footer{padding-top:16px;border-top:1px solid #364052}footer a{color:var(--accent)}
+@media(max-width:960px){body{padding:16px 24px 32px}main{gap:24px}h1{font-size:48px}ol{gap:16px}}
+@media(max-width:740px){body{max-width:560px;padding:12px 16px 32px}main,ol{grid-template-columns:1fr}main{margin:24px 0}h1{font-size:36px;line-height:40px;margin:8px 0 16px}.controls{margin:8px 0 16px}li,p{font-size:16px;line-height:24px}nav select{max-width:46%}ol{margin-bottom:24px}footer{flex-wrap:wrap}}
+@media(max-height:480px) and (min-width:741px){main{margin:12px 0}h1{font-size:30px;line-height:36px;margin:4px 0 8px}.controls{margin:8px 0}.play{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}
+</style></head>
+<body><nav><a id="back" href="../../wenjie-games/">← 文杰的游戏厅</a><select id="pageLang" aria-label="页面语言 / Language"></select></nav>
+<main><div><small id="genre"></small><h1>拼音勇者</h1>
+<a id="start" class="play" href="game.html"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2 18 10 4 18Z" fill="currentColor"/></svg><span>开始游戏</span></a>
+<div class="controls"><label for="gameLang">游戏语言</label><select id="gameLang"><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option></select></div>
+<p>一边练拼音，一边击退怪物。</p></div>
+<figure><img id="scene" width="1080" height="720" alt=""><figcaption></figcaption></figure></main>
+<section><h2></h2><ol><li data-n="01"></li><li data-n="02"></li><li data-n="03"></li></ol></section>
+<footer><a id="poster" href="poster.png" target="_blank" rel="noopener">游戏海报</a><a id="again" href="game.html">开始游戏</a></footer>
+<script>
+const early={"zh": ["抢先体验", "游戏海报"], "zh-Hant": ["搶先體驗", "遊戲海報"], "en": ["Early access", "Poster"], "es": ["Acceso anticipado", "Cartel"], "ja": ["先行体験", "ポスター"], "ko": ["미리 체험", "포스터"], "fr": ["Accès anticipé", "Affiche"], "de": ["Vorabversion", "Poster"], "pt": ["Acesso antecipado", "Pôster"]};const data={"zh": {"title": "拼音勇者", "genre": "拼音冒险", "desc": "一边练拼音，一边击退怪物。", "steps": ["看怪物头上的汉字，先找「水」。", "用键盘或屏幕按键输入 shui 发动攻击。", "打倒怪物后分配技能点，迎接下一波。"], "name": "简体中文", "arcade": "文杰的游戏厅", "prompt": "游戏语言", "start": "开始游戏", "how": "快速上手", "shot": "实机画面", "back": "返回游戏厅"}, "zh-Hant": {"title": "拼音勇者", "genre": "拼音冒險", "desc": "一邊練拼音，一邊擊退怪物。", "steps": ["看怪物頭上的漢字，先找「水」。", "用鍵盤或螢幕按鍵輸入 shui 發動攻擊。", "擊倒怪物後分配技能點，迎接下一波。"], "name": "繁體中文", "arcade": "文傑的遊戲廳", "prompt": "遊戲語言", "start": "開始遊戲", "how": "快速上手", "shot": "實機畫面", "back": "返回遊戲廳"}, "en": {"title": "Pinyin Hero", "genre": "Word adventure", "desc": "Type pinyin to fight off monsters.", "steps": ["Find 水 above a monster in pinyin mode.", "Type shui on your keyboard or tap the letters to attack.", "Spend skill points between waves to grow stronger."], "name": "English", "arcade": "Wenjie’s Arcade", "prompt": "Game language", "start": "Start game", "how": "How to play", "shot": "Gameplay", "back": "Back to arcade"}, "es": {"title": "Héroe del pinyin", "genre": "Aventura de palabras", "desc": "Escribe en pinyin para derrotar monstruos.", "steps": ["En el modo pinyin, busca 水 sobre un monstruo.", "Escribe shui con el teclado físico o en pantalla para atacar.", "Usa los puntos de habilidad para prepararte para la siguiente oleada."], "name": "Español", "arcade": "La sala de Wenjie", "prompt": "Idioma del juego", "start": "Empezar a jugar", "how": "Cómo jugar", "shot": "Captura del juego", "back": "Volver a la sala"}, "ja": {"title": "ピンイン勇者", "genre": "言葉の冒険", "desc": "ピンインを入力してモンスターを倒そう。", "steps": ["ピンインモードで敵の頭上の「水」を探そう。", "キーボードか画面のキーで shui と入力して攻撃。", "スキルポイントを使って次の襲撃に備えよう。"], "name": "日本語", "arcade": "ウェンジエのゲームセンター", "prompt": "ゲームの言語", "start": "ゲーム開始", "how": "遊び方", "shot": "ゲーム画面", "back": "一覧に戻る"}, "ko": {"title": "병음 용사", "genre": "단어 모험", "desc": "병음을 입력해 몬스터를 물리치세요.", "steps": ["병음 모드에서 몬스터 머리 위의 水를 찾으세요.", "키보드나 화면으로 shui를 입력해 공격하세요.", "스킬 포인트를 사용해 다음 공격에 대비하세요."], "name": "한국어", "arcade": "원제의 오락실", "prompt": "게임 언어", "start": "게임 시작", "how": "게임 방법", "shot": "게임 화면", "back": "목록으로"}, "fr": {"title": "Héros du pinyin", "genre": "Jeu de lettres", "desc": "Tapez en pinyin pour repousser les monstres.", "steps": ["En mode pinyin, repérez 水 au-dessus d’un monstre.", "Tapez shui au clavier ou sur l’écran pour attaquer.", "Dépensez vos points de compétence avant la vague suivante."], "name": "Français", "arcade": "La salle de jeux de Wenjie", "prompt": "Langue du jeu", "start": "Jouer", "how": "Comment jouer", "shot": "Capture du jeu", "back": "Retour aux jeux"}, "de": {"title": "Pinyin-Held", "genre": "Wortabenteuer", "desc": "Tippe Pinyin, um Monster zu besiegen.", "steps": ["Suche im Pinyin-Modus nach 水 über einem Monster.", "Tippe shui auf der Tastatur oder dem Bildschirm, um anzugreifen.", "Nutze deine Fähigkeitspunkte vor der nächsten Welle."], "name": "Deutsch", "arcade": "Wenjies Spielhalle", "prompt": "Spielsprache", "start": "Spiel starten", "how": "So spielst du", "shot": "Spielansicht", "back": "Zur Spielhalle"}, "pt": {"title": "Herói do pinyin", "genre": "Aventura com palavras", "desc": "Digite em pinyin para derrotar os monstros.", "steps": ["No modo pinyin, procure 水 acima de um monstro.", "Digite shui no teclado físico ou na tela para atacar.", "Use seus pontos de habilidade antes da próxima onda."], "name": "Português", "arcade": "Fliperama do Wenjie", "prompt": "Idioma do jogo", "start": "Começar a jogar", "how": "Como jogar", "shot": "Tela do jogo", "back": "Voltar aos jogos"}},el=q=>document.querySelector(q),menu=el('#pageLang'),game=el('#gameLang'),params=new URLSearchParams(location.search);
+const read=k=>{try{return localStorage.getItem('wj.hub.'+k)}catch{}};
+for(const [k,v] of Object.entries(data))menu.add(new Option(v.name,k));
+const preferred=params.get('lang')||read('lang')||navigator.language;
+const locale=Object.hasOwn(data,preferred)?preferred:/^zh-(TW|HK|MO|Hant)/i.test(preferred)?'zh-Hant':preferred.split('-')[0];
+menu.value=Object.hasOwn(data,locale)?locale:'en';
+const fallback=()=>menu.value.startsWith('zh')?'zh':menu.value==='es'?'es':'en';
+const selected=params.get('game')||(!params.has('lang')&&read('game'));
+game.value=['zh','en','es'].includes(selected)?selected:fallback();
+function show(save){
+ const l=menu.value,g=game.value,t=data[l],q='?lang='+l+'&game='+g;
+ document.documentElement.lang=l;document.title=t.title+' · '+t.arcade;
+ el('meta[name=description]').content=t.desc;
+ el('#back').textContent='← '+t.back;el('#back').href='../../wenjie-games/'+q;
+ el('#genre').textContent=early[l][0]+' · '+t.genre;el('#poster').textContent=early[l][1]+' ↗';el('h1').textContent=t.title;
+ el('#start span').textContent=t.start;el('#again').textContent=t.start+' →';
+ const u=new URL('game.html',location.href);u.search=location.search;u.searchParams.delete('game');u.searchParams.set('lang',g);u.hash=location.hash;
+ el('#start').href=el('#again').href=u.href;
+ el('label').textContent=t.prompt;el('p').textContent=t.desc;el('h2').textContent=t.how;
+ el('#scene').src='scene-'+g+'.jpg';el('#scene').alt=t.title+' · '+t.shot;
+ el('figcaption').textContent=t.shot+' · '+data[g].name;
+ document.querySelectorAll('li').forEach((e,i)=>e.textContent=t.steps[i]);
+ if(save){const url=new URL(location.href);url.searchParams.set('lang',l);url.searchParams.set('game',g);history.replaceState(null,'',url);try{localStorage.setItem('wj.hub.lang',l);localStorage.setItem('wj.hub.game',g)}catch{}}
+}
+menu.onchange=()=>{game.value=fallback();show(true)};game.onchange=()=>show(true);show(false);
+</script></body></html>

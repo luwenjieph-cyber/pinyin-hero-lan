@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "拼音勇者 · Pinyin Hero",
+  "short_name": "拼音勇者",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#09131f",
+  "background_color": "#09131f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
