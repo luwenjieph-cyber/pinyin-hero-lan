@@ -10,7 +10,19 @@
 
 [游戏海报 · Poster](https://luwenjieph-cyber.github.io/pinyin-hero-lan/play/poster.png) · [游戏厅 · Arcade](https://luwenjieph-cyber.github.io/wenjie-games/)
 
-[下载试玩包 · Download · Descargar](https://github.com/luwenjieph-cyber/pinyin-hero-lan/releases/tag/web-preview-20261221) · pinyin-hero-lan-web-preview.zip
+**网页单机版 1.1.0 · Web 1.1.0 · 2026-12-30**
+
+[下载网页版 · Download offline · Descargar ZIP (337 MB)](https://github.com/luwenjieph-cyber/pinyin-hero-lan/releases/download/web-preview-20261221/pinyin-hero-lan-web-preview.zip) · [署名](play/NOTICE.txt) · [西语发音来源](play/src/voices/ES-CREDITS.md)
+
+新增复习本、错题本和词灵冒险。解压全部文件后打开 `拼音勇者.html`，保留旁边的 `src` 文件夹。旧存档留在原来的浏览器和网址。网页的界面语言与已经保存的学习目标可以不同，学习目标可在设置中调整。
+
+Unzip the full folder, keep `src` alongside `拼音勇者.html` and open that file in your browser. Your existing learning settings and progress are stored in the original browser.
+
+Extrae la carpeta completa. Abre `拼音勇者.html` junto a la carpeta `src`. La partida y las preferencias se guardan en el navegador de origen.
+
+SHA-256 `b53d119b700eba3434d9edbe4bac0d7bcfbc16105e2f63a7c1581b5e84f1e782`
+
+本次只更新网页单机版。联机入口和原有联机包不变。ZIP 内的“候选”字样是打包时的说明。iOS、Android 和 Windows 的版本独立发布。
 
 ![拼音勇者 · Pinyin Hero](play/poster.png)
 
@@ -18,9 +30,9 @@
 
 # 拼音勇者 · Pinyin Hero
 
-看见「水」就输入 **shui**，拼对即可攻击。单人冒险可离线游玩。在「设置 → 语言」切换中文、英文和双语提示。
+看见「水」就输入 **shui**，拼对即可攻击。单人冒险可离线游玩。在「设置 → 语言」切换中文、英文、西班牙语和双语提示。
 
-See 水 and type **shui** to attack. Play solo offline, or start a game with friends over Wi-Fi. Switch between Chinese and English in **Settings → Language**.
+See 水 and type **shui** to attack. Play solo offline, or start a game with friends over Wi-Fi. Choose Chinese, English or Spanish in **Settings → Language**.
 
 ## 单人冒险 · Offline adventure
 
